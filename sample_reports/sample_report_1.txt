@@ -1,0 +1,10 @@
+age: 57
+gender: male
+Symptoms: fatigue, thirst
+Medication: metformin, atorvastatin
+HbA1c: 8.2 %
+LDL: 168 mg/dL
+WBC: 11.8 K/uL
+Hemoglobin: 11.2 g/dL
+BP: 152/96 mmHg
+Diagnosis note: uncontrolled diabetes and hypertension.
